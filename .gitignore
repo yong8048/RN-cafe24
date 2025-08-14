@@ -1,0 +1,82 @@
+# --- General ---
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment
+.env
+.env.*
+*.local
+
+# Node
+node_modules/
+.npm/
+
+# Caches / Build outputs
+.cache/
+.tmp/
+.temp/
+dist/
+build/
+coverage/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.iml
+
+# --- React Native / Metro ---
+.metro-cache/
+.watchman-cookie-*
+
+# --- Android ---
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+android/*.iml
+
+# Android keys (DO NOT COMMIT)
+*.keystore
+*.jks
+android/app/debug.keystore
+android/app/release.keystore
+
+# Android artifacts
+*.apk
+*.aab
+
+# --- iOS / Xcode ---
+ios/build/
+ios/DerivedData/
+ios/Pods/
+# Xcode user data
+**/*.xcuserstate
+**/*.xcuserdata/
+# Swift Package Manager artifacts
+**/.swiftpm/
+
+# iOS artifacts
+*.ipa
+*.xcarchive
+
+# --- Ruby / Bundler (for Fastlane, etc.) ---
+.bundle/
+vendor/
+
+# --- Misc ---
+*.orig
+*.rej
+
+# Keep lockfiles (do NOT ignore these)
+!package-lock.json
+!yarn.lock
+!pnpm-lock.yaml
+!ios/Podfile.lock
+!Gemfile.lock
